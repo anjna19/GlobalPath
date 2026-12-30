@@ -1,7 +1,7 @@
 
 import axios from 'axios'
 
-const BASE_URL = 'http://localhost:3000'
+const BASE_URL = 'https://globalpath-api.onrender.com'
 
 export const getAllCountriesAPI = async () => {
     return await axios.get(`${BASE_URL}/countries`)
