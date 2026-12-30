@@ -1,0 +1,173 @@
+{
+  "countries": [
+    {
+      "id": "1",
+      "name": "Canada",
+      "image": "https://images.unsplash.com/photo-1519832979-6fa011b87667",
+      "description": "Explore world-class education in Canada."
+    },
+    {
+      "id": "2",
+      "name": "United Kingdom",
+      "image": "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad",
+      "description": "Experience quality education in the UK."
+    },
+    {
+      "id": "3",
+      "name": "Australia",
+      "image": "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9",
+      "description": "Discover excellent universities in Australia."
+    },
+    {
+      "id": "4",
+      "name": "Germany",
+      "image": "https://images.unsplash.com/photo-1467269204594-9661b134dd2b",
+      "description": "Study in Germany with excellent academic opportunities."
+    }
+  ],
+  "universities": [
+    {
+      "id": "1",
+      "name": "University of Toronto",
+      "country": "Canada",
+      "location": "Toronto",
+      "image": "https://images.unsplash.com/photo-1562774053-701939374585",
+      "ranking": 25,
+      "tuitionFee": "CAD 45,000",
+      "description": "A leading public research university in Canada."
+    },
+    {
+      "id": "2",
+      "name": "University of Oxford",
+      "country": "United Kingdom",
+      "location": "Oxford",
+      "image": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f",
+      "ranking": 3,
+      "tuitionFee": "GBP 35,000",
+      "description": "One of the world's renowned universities."
+    },
+    {
+      "id": "3",
+      "name": "University of Melbourne",
+      "country": "Australia",
+      "location": "Melbourne",
+      "image": "https://images.unsplash.com/photo-1564981797816-1043664bf78d",
+      "ranking": 19,
+      "tuitionFee": "AUD 40,000",
+      "description": "A leading university in Australia."
+    },
+    {
+      "id": "4",
+      "name": "Technical University of Munich",
+      "country": "Germany",
+      "location": "Munich",
+      "image": "https://images.unsplash.com/photo-1568792923760-d70635a89fdc",
+      "ranking": 22,
+      "tuitionFee": "Check course fees",
+      "description": "A renowned technical university in Germany."
+    }
+  ],
+  "courses": [
+    {
+      "id": "1",
+      "name": "Computer Science",
+      "university": "University of Toronto",
+      "country": "Canada",
+      "degree": "Master's",
+      "duration": "2 Years"
+    },
+    {
+      "id": "2",
+      "name": "Data Science",
+      "university": "University of Oxford",
+      "country": "United Kingdom",
+      "degree": "Master's",
+      "duration": "1 Year"
+    },
+    {
+      "id": "3",
+      "name": "Information Technology",
+      "university": "University of Melbourne",
+      "country": "Australia",
+      "degree": "Master's",
+      "duration": "2 Years"
+    }
+  ],
+  "scholarships": [
+    {
+      "id": "1",
+      "name": "International Excellence Scholarship",
+      "country": "Canada",
+      "university": "University of Toronto",
+      "amount": "CAD 10,000",
+      "eligibility": "International students with excellent academic records",
+      "deadline": "2027-03-30"
+    },
+    {
+      "id": "2",
+      "name": "Oxford Graduate Scholarship",
+      "country": "United Kingdom",
+      "university": "University of Oxford",
+      "amount": "GBP 8,000",
+      "eligibility": "Students applying for postgraduate programmes",
+      "deadline": "2027-04-15"
+    },
+    {
+      "id": "3",
+      "name": "Melbourne International Scholarship",
+      "country": "Australia",
+      "university": "University of Melbourne",
+      "amount": "AUD 10,000",
+      "eligibility": "International undergraduate students",
+      "deadline": "2027-05-20"
+    },
+    {
+      "id": "4",
+      "name": "DAAD Scholarship",
+      "country": "Germany",
+      "university": "Technical University of Munich",
+      "amount": "EUR 934 per month",
+      "eligibility": "Eligible international postgraduate students",
+      "deadline": "2027-06-10"
+    }
+  ],
+  "users": [
+    {
+      "name": "anu",
+      "email": "anu@gmail.com",
+      "password": "123",
+      "role": "user",
+      "id": "O_0piYRh-tg"
+    },
+    {
+      "name": "dona",
+      "email": "dona@gmail.com",
+      "password": "1234",
+      "role": "user",
+      "id": "Qqy045w9K5E"
+    },
+    {
+      "name": "anu",
+      "email": "anu@gmail.com",
+      "password": "789",
+      "role": "user",
+      "id": "locQoWWou08"
+    }
+  ],
+  "applications": [
+    {
+      "name": "dona",
+      "email": "d@gmail.com",
+      "phone": "7894561236",
+      "course": "data analytics",
+      "universityId": "1",
+      "university": "University of Toronto",
+      "country": "Canada",
+      "status": "Pending",
+      "id": "xTmWoGJqKYw"
+    }
+  ],
+  "wishlist": [],
+  "queries": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}

@@ -1,0 +1,39 @@
+
+.hero-section {
+  background: linear-gradient(
+        rgba(38, 22, 131, 0.526),
+        rgba(9, 21, 60, 0.479)
+    ),
+    url('https://www.unimoni.in/blog/wp-content/uploads/2021/09/University-860x560.png');
+  background-size: cover;
+  background-position: center;
+  padding: 100px 0;
+}
+
+.destination-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+.destination-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  transition: 0.3s;
+}
+
+.destination-card:hover img {
+  transform: scale(1.08);
+}
+
+.destination-card h5 {
+  position: absolute;
+  bottom: 10px;
+  left: 15px;
+  color: white;
+  font-weight: bold;
+  text-shadow: 1px 1px 5px black;
+}
